@@ -42,7 +42,7 @@ The competition evaluates each task using a combined metric: `0.7 × Macro-F1 + 
 | :--- | :---: | :--- |
 | Official Baseline | `0.5195` | Provided by organizers |
 | Reference Result | `0.8234` | Official scientific committee reference |
-| **My Solution** | **`0.9832`** | **2nd Place (2/26) on Public A & Private B Leaderboards** |
+| **My Solution** | **`0.9909`** | **2nd Place (2/26) on Public A & Private B Leaderboards** |
 
 ![Leaderboard Ranking](figures/leaderboard.png)
 
